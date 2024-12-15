@@ -14,5 +14,9 @@ Elle contient:
 
 
 
+## IA générative
+
+utilisation et aide de l'IA pour certaines parties de mon travail
+
 
 
