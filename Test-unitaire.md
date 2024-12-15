@@ -117,6 +117,3 @@ class TestFraction(unittest.TestCase):
     def test_puissance_non_valide(self):
         with self.assertRaises(TypeError):
             Fraction(1, 2) ** "n'est pas une fraction"
-
-if __name__ == "__main__":
-    unittest.main()
