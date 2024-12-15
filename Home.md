@@ -1,8 +1,8 @@
 # Class-Fraction
 
-##Lien de la démo
+## Lien de la démo
 
-##Explications spécifications
+## Explications spécifications
 
 Un spécifitation est une explication des fonctionnalités d'une classe, de règles, etc. Elle definit ce que le script doit faire 
 Elle contient:
