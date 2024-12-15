@@ -2,6 +2,8 @@
 
 ## Lien de la démo
 
+https://youtu.be/nZGe5n-yGw4
+
 ## Explications spécifications
 
 Un spécifitation est une explication des fonctionnalités d'une classe, de règles, etc. Elle definit ce que le script doit faire 
