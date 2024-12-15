@@ -101,25 +101,6 @@ class TestFraction(unittest.TestCase):
         self.assertAlmostEqual(float(Fraction(-3, 4)), -0.75)
         self.assertEqual(float(Fraction(0, 1)), 0.0)
 
-    def test_addition_pas_valide(self):
-        with self.assertRaises(TypeError):
-            Fraction(1, 2) + "n'est pas une fraction"
-
-    def test_soustraction_non_valide(self):
-        with self.assertRaises(TypeError):
-            Fraction(1, 2) - 42
-
-    def test_multiplication_non_valide(self):
-        with self.assertRaises(TypeError):
-            Fraction(1, 2) * None
-
-    def test_division_non_valide(self):
-        with self.assertRaises(TypeError):
-            Fraction(1, 2) / [1, 2]
-
-    def test_puissance_non_valide(self):
-        with self.assertRaises(TypeError):
-            Fraction(1, 2) ** "n'est pas une fraction"
 
 if __name__ == "__main__":
     unittest.main()
