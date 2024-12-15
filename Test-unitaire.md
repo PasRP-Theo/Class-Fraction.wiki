@@ -1,5 +1,4 @@
-import unittest
-from fraction import Fraction
+
 ´´´python
 
 class TestFraction(unittest.TestCase):
