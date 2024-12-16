@@ -10,7 +10,7 @@ Un spécifitation est une explication des fonctionnalités d'une classe, de règ
 Elle contient:
  - PRE : avant d'utiliser une methode, il faut que les conditions soient vraies
  - Post : comment sera le systeme apres l'excécution du programme
- - Raises : les erreurs ou exceptions
+ - Raises : pour indiquer les erreurs ou exceptions
 
 
 
